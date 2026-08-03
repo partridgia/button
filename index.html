@@ -194,7 +194,7 @@ function setStatus(msg, cls){
 
 // Single call to Alchemy's indexer covering all three contracts at once.
 // This is the only lookup path now - no on-chain scanning fallback.
-const ALCHEMY_BASE = "https://eth-mainnet.g.alchemy.com/nft/v3/demo/getNFTsForOwner";
+const ALCHEMY_BASE = "https://eth-mainnet.g.alchemy.com/nft/v3/docs-demo/getNFTsForOwner";
 
 async function getOwnedTokens(owner){
   const contractAddrs = ASSETS.map(a => a.contract);
